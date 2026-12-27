@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Central White Shape: Combined Lotus/Leaf and Checkmark -->
+    <!-- Positioned within the 66dp safe zone (approx. 21 to 87 range) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30
+                          C40,30 35,40 35,54
+                          C35,68 44,78 54,78
+                          C64,78 73,68 73,54
+                          C73,40 68,30 54,30 Z" />
+
+    <!-- Checkmark carved into the lotus -->
+    <path
+        android:strokeColor="#26A69A"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M44,54 L52,62 L64,44" />
+
+</vector>

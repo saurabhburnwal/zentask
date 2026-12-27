@@ -1,0 +1,27 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Local tooling and build output
+/.idea/
+/.agent/
+/.kotlin/
+/app/release/
+/input_images/
+*.apk
+*.aab
+*.jks
+*.keystore
+*.zip
