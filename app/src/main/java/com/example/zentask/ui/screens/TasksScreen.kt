@@ -215,14 +215,15 @@ fun TaskDialog(
 ) {
     var title by remember { mutableStateOf(task?.title ?: "") }
     var description by remember { mutableStateOf(task?.description ?: "") }
+    // DatePicker reads and returns UTC midnight, so convert its dates in UTC, not IST.
     val sdf = remember {
         SimpleDateFormat("dd MMM yyyy", Locale.getDefault()).apply {
-            timeZone = IST
+            timeZone = TimeZone.getTimeZone("UTC")
         }
     }
     val initialMillis = remember(task?.dueDate) {
         try {
-            sdf.parse(task?.dueDate ?: "")?.time ?: System.currentTimeMillis()
+            sdf.parse(task?.dueDate ?: sdfDisplay().format(Date()))?.time ?: System.currentTimeMillis()
         } catch (_: Exception) {
             System.currentTimeMillis()
         }
